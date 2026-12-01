@@ -7112,6 +7112,12 @@
 		(uuid "67bd9bb3-859a-4009-b19e-6846a3109c7d")
 	)
 	(junction
+		(at 161.29 57.15)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6af72102-b741-4637-964b-b59e24819658")
+	)
+	(junction
 		(at 250.19 198.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7178,6 +7184,12 @@
 		(uuid "85d7952e-50de-43e4-8ae1-d454c33576b2")
 	)
 	(junction
+		(at 161.29 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8a24174c-e2fa-42af-9230-1fa392131bf1")
+	)
+	(junction
 		(at 388.62 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7194,6 +7206,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "987549b8-22fc-4307-9dbf-b74fc4903671")
+	)
+	(junction
+		(at 330.2 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c55009e-6939-48e2-8c77-1b2e4ff4bf58")
 	)
 	(junction
 		(at 116.84 193.04)
@@ -7248,6 +7266,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a8dfd110-018a-4f38-9e83-e901eb7a83f2")
+	)
+	(junction
+		(at 330.2 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9360847-1604-4092-ad46-a30972153304")
 	)
 	(junction
 		(at 134.62 80.01)
@@ -7328,6 +7352,12 @@
 		(uuid "b2522b41-0d5e-412e-a4b2-f97477198751")
 	)
 	(junction
+		(at 74.93 187.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3478c98-73ed-45b8-a293-8ceb470c608b")
+	)
+	(junction
 		(at 168.91 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7350,6 +7380,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbb3d341-8e4a-4ccb-b99d-c38bf7d21d37")
+	)
+	(junction
+		(at 330.2 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be890956-032e-4a56-91ab-2e2917a02d8a")
 	)
 	(junction
 		(at 82.55 190.5)
@@ -7436,10 +7472,22 @@
 		(uuid "e4b401d9-951f-4421-930c-6a80e834168f")
 	)
 	(junction
+		(at 161.29 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4b9665e-39a2-4bd2-849f-0c204b541036")
+	)
+	(junction
 		(at 234.95 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e608d0f2-77dd-4dfa-b23b-4716de9bb9a6")
+	)
+	(junction
+		(at 347.98 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed18abb9-fc56-4451-b331-7884655092b7")
 	)
 	(junction
 		(at 44.45 45.72)
@@ -7518,6 +7566,14 @@
 	(no_connect
 		(at 57.15 190.5)
 		(uuid "966df5ed-e45f-4b37-b89b-3031d78ad3fc")
+	)
+	(no_connect
+		(at 326.39 44.45)
+		(uuid "9ef30466-0ddc-4b53-9cb2-5b2641f87254")
+	)
+	(no_connect
+		(at 157.48 45.72)
+		(uuid "afc0ad27-9210-4cbb-9af3-75a5608c76ae")
 	)
 	(no_connect
 		(at 115.57 43.18)
@@ -7746,6 +7802,16 @@
 			(type default)
 		)
 		(uuid "0a9bfcbc-f938-47da-80c0-9dea00ce2549")
+	)
+	(wire
+		(pts
+			(xy 74.93 187.96) (xy 77.47 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0acb7b5e-f55b-4809-9c82-d1977fdf8ea0")
 	)
 	(wire
 		(pts
@@ -8056,6 +8122,16 @@
 			(type default)
 		)
 		(uuid "1de073e4-7357-4e14-af79-a606728b411f")
+	)
+	(wire
+		(pts
+			(xy 347.98 29.21) (xy 355.6 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e3ce874-1efe-4591-90fb-ae6f10ddefac")
 	)
 	(wire
 		(pts
@@ -8409,6 +8485,16 @@
 	)
 	(wire
 		(pts
+			(xy 330.2 55.88) (xy 331.47 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34b0b337-c0f2-4d36-8c42-d6159d87d90d")
+	)
+	(wire
+		(pts
 			(xy 191.77 127) (xy 194.31 127)
 		)
 		(stroke
@@ -8499,7 +8585,7 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 55.88) (xy 331.47 55.88)
+			(xy 326.39 55.88) (xy 330.2 55.88)
 		)
 		(stroke
 			(width 0)
@@ -8549,7 +8635,7 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 33.02) (xy 331.47 33.02)
+			(xy 326.39 33.02) (xy 330.2 33.02)
 		)
 		(stroke
 			(width 0)
@@ -8686,6 +8772,16 @@
 			(type default)
 		)
 		(uuid "483df0f9-c5c7-47ad-9e0e-abe19825a283")
+	)
+	(wire
+		(pts
+			(xy 161.29 45.72) (xy 161.29 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "487cffee-d9bd-498f-a59c-06a550d8de78")
 	)
 	(wire
 		(pts
@@ -8829,16 +8925,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 45.72) (xy 181.61 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fe4620b-75d5-459f-a7ef-e3353fdc1994")
-	)
-	(wire
-		(pts
 			(xy 160.02 200.66) (xy 168.91 200.66)
 		)
 		(stroke
@@ -8886,6 +8972,26 @@
 			(type default)
 		)
 		(uuid "528fe1be-4795-46a4-ba2e-52ee04c49fa9")
+	)
+	(wire
+		(pts
+			(xy 77.47 186.69) (xy 77.47 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52c962d6-f195-4430-a316-5b46dac38ada")
+	)
+	(wire
+		(pts
+			(xy 330.2 44.45) (xy 346.71 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53034490-0cea-40e5-8ada-526ff623566d")
 	)
 	(polyline
 		(pts
@@ -9069,7 +9175,7 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 96.52) (xy 290.83 100.33)
+			(xy 284.48 96.52) (xy 288.29 100.33)
 		)
 		(stroke
 			(width 0)
@@ -9116,6 +9222,16 @@
 			(type default)
 		)
 		(uuid "5d5554cd-dae0-4cef-ab1c-63776dccc45d")
+	)
+	(wire
+		(pts
+			(xy 161.29 45.72) (xy 181.61 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fb7a03a-518d-4cc8-8e2b-016f587f0104")
 	)
 	(wire
 		(pts
@@ -9269,6 +9385,16 @@
 	)
 	(wire
 		(pts
+			(xy 330.2 44.45) (xy 330.2 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aa69cdf-d01b-41e0-9567-46bcabda4b91")
+	)
+	(wire
+		(pts
 			(xy 53.34 204.47) (xy 81.28 204.47)
 		)
 		(stroke
@@ -9379,7 +9505,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 57.15) (xy 162.56 57.15)
+			(xy 157.48 57.15) (xy 161.29 57.15)
 		)
 		(stroke
 			(width 0)
@@ -9396,6 +9522,16 @@
 			(type default)
 		)
 		(uuid "73425380-2454-4fee-be2f-448792429217")
+	)
+	(wire
+		(pts
+			(xy 161.29 57.15) (xy 162.56 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7396c50f-353e-4f5a-a8c9-53ec5fb0e870")
 	)
 	(polyline
 		(pts
@@ -9649,6 +9785,16 @@
 	)
 	(wire
 		(pts
+			(xy 330.2 39.37) (xy 330.2 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82bf3503-fbef-479f-ab93-69bc0287335e")
+	)
+	(wire
+		(pts
 			(xy 59.69 48.26) (xy 58.42 48.26)
 		)
 		(stroke
@@ -9736,6 +9882,16 @@
 			(type default)
 		)
 		(uuid "86d80205-d11e-4b2a-a21d-91d174ab9842")
+	)
+	(wire
+		(pts
+			(xy 161.29 34.29) (xy 162.56 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86fea4a7-6310-4cb0-9720-d0616024bc04")
 	)
 	(wire
 		(pts
@@ -9879,6 +10035,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 40.64) (xy 161.29 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f548c5a-f105-41cc-86d1-c6cd426f9118")
+	)
+	(wire
+		(pts
 			(xy 111.76 190.5) (xy 111.76 201.93)
 		)
 		(stroke
@@ -10009,7 +10175,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 34.29) (xy 162.56 34.29)
+			(xy 157.48 34.29) (xy 161.29 34.29)
 		)
 		(stroke
 			(width 0)
@@ -10089,7 +10255,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 100.33) (xy 298.45 100.33)
+			(xy 288.29 100.33) (xy 298.45 100.33)
 		)
 		(stroke
 			(width 0)
@@ -10459,6 +10625,16 @@
 	)
 	(wire
 		(pts
+			(xy 330.2 33.02) (xy 331.47 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b23171d3-b19d-4dfc-84bf-2c828ee1cd29")
+	)
+	(wire
+		(pts
 			(xy 284.48 138.43) (xy 285.75 139.7)
 		)
 		(stroke
@@ -10499,7 +10675,7 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 96.52) (xy 287.02 96.52)
+			(xy 280.67 96.52) (xy 284.48 96.52)
 		)
 		(stroke
 			(width 0)
@@ -10589,6 +10765,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 34.29) (xy 161.29 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8aa07ae-a95a-44cb-bb92-003aec312f09")
+	)
+	(wire
+		(pts
 			(xy 339.09 33.02) (xy 339.09 55.88)
 		)
 		(stroke
@@ -10616,6 +10802,16 @@
 			(type default)
 		)
 		(uuid "b9b8a2a5-3b3f-424d-88d4-4a04b4449432")
+	)
+	(wire
+		(pts
+			(xy 161.29 55.88) (xy 161.29 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbefffbd-0cb9-45d0-ab25-f8eb86f008bf")
 	)
 	(wire
 		(pts
@@ -10699,7 +10895,7 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 29.21) (xy 355.6 29.21)
+			(xy 339.09 29.21) (xy 347.98 29.21)
 		)
 		(stroke
 			(width 0)
@@ -10856,6 +11052,16 @@
 			(type default)
 		)
 		(uuid "c9580a06-4833-4aa6-be67-8c751a70ee82")
+	)
+	(wire
+		(pts
+			(xy 347.98 27.94) (xy 347.98 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9bdb8d9-7c77-4bf9-bae1-c34555284384")
 	)
 	(wire
 		(pts
@@ -11609,16 +11815,6 @@
 	)
 	(wire
 		(pts
-			(xy 326.39 44.45) (xy 346.71 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f780354f-7710-44bf-a1ba-bf90942fdcfc")
-	)
-	(wire
-		(pts
 			(xy 384.81 34.29) (xy 384.81 43.18)
 		)
 		(stroke
@@ -11626,6 +11822,16 @@
 			(type default)
 		)
 		(uuid "f7cc71cd-5e13-4aac-a88a-e9a4181758cb")
+	)
+	(wire
+		(pts
+			(xy 330.2 54.61) (xy 330.2 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7fc8343-1e29-4fe3-b8b6-756faa7e7bd7")
 	)
 	(wire
 		(pts
@@ -11696,6 +11902,16 @@
 			(type default)
 		)
 		(uuid "fb71892d-9cb3-46b3-8ba1-4da54eeb2595")
+	)
+	(wire
+		(pts
+			(xy 330.2 33.02) (xy 330.2 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc11f7ce-f59d-4de6-8421-44faa6c9cda1")
 	)
 	(wire
 		(pts
@@ -14727,6 +14943,109 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_Small")
+		(at 161.29 38.1 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "261b3bc4-3caa-4757-a30b-0cefc2108cff")
+		(property "Reference" "D713"
+			(at 163.576 37.592 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PMEG4010ESBYL"
+			(at 163.576 39.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 161.29 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/datasheet/C478156_PMEG4010ESBYL.pdf"
+			(at 161.29 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40 V, 1 A low-forward-voltage Schottky barrier rectifier, DSN1006-2"
+			(at 161.29 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C478156"
+			(at 161.29 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Position Offset" ""
+			(at 161.29 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8cd600bc-9252-4690-8d04-9b605a45ebde")
+		)
+		(pin "1"
+			(uuid "00ac58fc-8761-48b3-beeb-63d2517ce873")
+		)
+		(instances
+			(project "InverterLeg"
+				(path "/8d0c1d66-35ef-4a53-a28f-436a11b54f42"
+					(reference "D713")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky_Small")
 		(at 165.1 34.29 180)
 		(unit 1)
 		(body_style 1)
@@ -14737,7 +15056,7 @@
 		(dnp no)
 		(uuid "263fccee-ca15-4104-ae2c-d56d39cbde0e")
 		(property "Reference" "D703"
-			(at 159.766 27.686 0)
+			(at 159.766 29.718 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14748,7 +15067,7 @@
 			)
 		)
 		(property "Value" "PMEG4010ESBYL"
-			(at 159.512 29.718 0)
+			(at 159.512 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14823,6 +15142,95 @@
 			(project "InverterLeg"
 				(path "/8d0c1d66-35ef-4a53-a28f-436a11b54f42"
 					(reference "D703")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 77.47 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "27ec8f78-0626-45ab-951f-c8eae9506c5e")
+		(property "Reference" "TP824"
+			(at 77.47 181.864 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 80.01 184.6579 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Footprints:TestPoint_Pad_D1.0mm_small_courtyard"
+			(at 82.55 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 77.47 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Position Offset" ""
+			(at 77.47 186.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "afae6310-3e8d-4fe8-917d-4e91db44e714")
+		)
+		(instances
+			(project "InverterLeg"
+				(path "/8d0c1d66-35ef-4a53-a28f-436a11b54f42"
+					(reference "TP824")
 					(unit 1)
 				)
 			)
@@ -15500,7 +15908,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 74.93 180.848 0)
+			(at 74.93 178.562 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17442,6 +17850,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Schottky_Small")
+		(at 330.2 36.83 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "569548c2-adfc-4dcb-830a-316b6d33b9a9")
+		(property "Reference" "D711"
+			(at 332.486 36.322 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PMEG4010ESBYL"
+			(at 332.486 38.1 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 330.2 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/datasheet/C478156_PMEG4010ESBYL.pdf"
+			(at 330.2 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40 V, 1 A low-forward-voltage Schottky barrier rectifier, DSN1006-2"
+			(at 330.2 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C478156"
+			(at 330.2 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Position Offset" ""
+			(at 330.2 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1d71fbf9-2b22-47ad-bc58-e8776ddb11a2")
+		)
+		(pin "1"
+			(uuid "d72dfec9-7e99-42f1-a6f4-95a020adcc13")
+		)
+		(instances
+			(project "InverterLeg"
+				(path "/8d0c1d66-35ef-4a53-a28f-436a11b54f42"
+					(reference "D711")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 284.48 41.91 0)
 		(mirror y)
@@ -17901,7 +18412,7 @@
 		(dnp no)
 		(uuid "653e447f-07cc-4365-bb99-fcb21bdbb78f")
 		(property "Reference" "D704"
-			(at 169.418 51.054 0)
+			(at 168.148 59.436 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17912,7 +18423,7 @@
 			)
 		)
 		(property "Value" "PMEG4010ESBYL"
-			(at 169.418 53.594 0)
+			(at 177.8 61.468 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20678,7 +21189,7 @@
 		(dnp no)
 		(uuid "936eba0b-2337-4b21-b827-17a85d535cae")
 		(property "Reference" "D710"
-			(at 336.804 50.546 0)
+			(at 344.17 57.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20689,7 +21200,7 @@
 			)
 		)
 		(property "Value" "PMEG4010ESBYL"
-			(at 336.804 53.086 0)
+			(at 344.17 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21920,6 +22431,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Schottky_Small")
+		(at 330.2 52.07 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b201a89a-6288-4d4f-8838-b27089b06137")
+		(property "Reference" "D712"
+			(at 332.486 52.578 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PMEG4010ESBYL"
+			(at 332.486 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 330.2 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/datasheet/C478156_PMEG4010ESBYL.pdf"
+			(at 330.2 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40 V, 1 A low-forward-voltage Schottky barrier rectifier, DSN1006-2"
+			(at 330.2 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C478156"
+			(at 330.2 52.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Position Offset" ""
+			(at 330.2 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d1bc71b6-3924-4460-bc9a-378944e1d444")
+		)
+		(pin "1"
+			(uuid "7812e5ef-5745-4b16-8aac-0123ee79cef9")
+		)
+		(instances
+			(project "InverterLeg"
+				(path "/8d0c1d66-35ef-4a53-a28f-436a11b54f42"
+					(reference "D712")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 346.71 106.68 90)
 		(unit 1)
@@ -22003,6 +22618,110 @@
 			(project "InverterLeg"
 				(path "/8d0c1d66-35ef-4a53-a28f-436a11b54f42"
 					(reference "TP822")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky_Small")
+		(at 161.29 53.34 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b31b2c42-aa98-4d07-8601-71b838c0e186")
+		(property "Reference" "D714"
+			(at 163.576 53.848 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PMEG4010ESBYL"
+			(at 163.576 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 161.29 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/datasheet/C478156_PMEG4010ESBYL.pdf"
+			(at 161.29 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40 V, 1 A low-forward-voltage Schottky barrier rectifier, DSN1006-2"
+			(at 161.29 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C478156"
+			(at 161.29 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Position Offset" ""
+			(at 161.29 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "adfe2333-1cb7-4859-a88f-604135ceac44")
+		)
+		(pin "1"
+			(uuid "a623a62e-1aaa-4bd4-89c2-553d24e24c46")
+		)
+		(instances
+			(project "InverterLeg"
+				(path "/8d0c1d66-35ef-4a53-a28f-436a11b54f42"
+					(reference "D714")
 					(unit 1)
 				)
 			)
@@ -23778,6 +24497,95 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 347.98 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "d56d25cf-101a-42b6-850c-e84a90078115")
+		(property "Reference" "TP823"
+			(at 345.186 22.606 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" ""
+			(at 350.52 25.9079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Footprints:TestPoint_Pad_D1.0mm_small_courtyard"
+			(at 353.06 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 347.98 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Position Offset" ""
+			(at 347.98 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1037f03d-0447-4543-bca8-ba6c1531fbc3")
+		)
+		(instances
+			(project "InverterLeg"
+				(path "/8d0c1d66-35ef-4a53-a28f-436a11b54f42"
+					(reference "TP823")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Symbols:+5V_DGND")
 		(at 172.72 179.07 0)
 		(unit 1)
@@ -24522,7 +25330,7 @@
 			)
 		)
 		(property "Value" "+5V_DGND"
-			(at 71.12 182.626 0)
+			(at 71.12 178.308 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

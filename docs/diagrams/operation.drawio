@@ -1,0 +1,24 @@
+<mxfile host="app.diagrams.net" modified="2026-12-02T00:00:00.000Z" agent="HB_board README" version="24.7.17" type="device">
+  <diagram id="hb-operation" name="Fonctionnement HB">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Half-bridge OWNVERTER V1.1.1 — vue fonctionnelle" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="30" y="20" width="1060" height="40" as="geometry"/></mxCell>
+        <mxCell id="logic" value="J831 : +5V_DGND, DGND, PWMH, PWML, DIS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=15;" vertex="1" parent="1"><mxGeometry x="40" y="100" width="290" height="70" as="geometry"/></mxCell>
+        <mxCell id="driver" value="U603 UCC21520DWR&#xa;Pilote de grille isolé&#xa;DT : R609 = 20 kΩ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=15;" vertex="1" parent="1"><mxGeometry x="430" y="100" width="270" height="80" as="geometry"/></mxCell>
+        <mxCell id="power" value="J825 : +12V_PGND, PGND2, EN&#xa;J804 : ventilateur / FAN_ON / SPEED" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=15;" vertex="1" parent="1"><mxGeometry x="40" y="240" width="290" height="80" as="geometry"/></mxCell>
+        <mxCell id="isolated" value="U704 + T802 → U802 : 12 V LS&#xa;U707 + T801 → U801 : 12 V HS&#xa;Références Kelvin distinctes" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=15;" vertex="1" parent="1"><mxGeometry x="430" y="230" width="270" height="100" as="geometry"/></mxCell>
+        <mxCell id="bridge" value="Q802 (HS) + Q801 (LS)&#xa;J811 : Vhigh&#xa;J817 : SWN (sortie)&#xa;J814 : retour puissance LS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=15;" vertex="1" parent="1"><mxGeometry x="810" y="100" width="280" height="120" as="geometry"/></mxCell>
+        <mxCell id="i2c" value="J827 : +5V_PGND / PGND&#xa;SCL_PWR / SDA_PWR&#xa;ADDR_HS / ADDR_LS&#xa;ALERT_HS / ALERT_LS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=15;" vertex="1" parent="1"><mxGeometry x="40" y="420" width="290" height="110" as="geometry"/></mxCell>
+        <mxCell id="sensors" value="U815 T117B HS : 0x40&#xa;U811 T117B LS : 0x41&#xa;U803 24C02S : 0x50" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=15;" vertex="1" parent="1"><mxGeometry x="430" y="430" width="270" height="90" as="geometry"/></mxCell>
+        <mxCell id="note" value="Vue fonctionnelle. Les noms de nets, broches, polarités et isolements exacts sont définis par le schéma KiCad." style="text;html=1;align=left;whiteSpace=wrap;fontSize=13;fontColor=#666666;" vertex="1" parent="1"><mxGeometry x="40" y="590" width="950" height="40" as="geometry"/></mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="logic" target="driver" style="endArrow=block;html=1;rounded=0;strokeColor=#82b366;strokeWidth=2;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="driver" target="bridge" style="endArrow=block;html=1;rounded=0;strokeColor=#82b366;strokeWidth=2;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="power" target="isolated" style="endArrow=block;html=1;rounded=0;strokeColor=#6c8ebf;strokeWidth=2;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="isolated" target="driver" style="endArrow=block;html=1;rounded=0;strokeColor=#6c8ebf;strokeWidth=2;"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="i2c" target="sensors" style="endArrow=block;html=1;rounded=0;strokeColor=#9673a6;strokeWidth=2;"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

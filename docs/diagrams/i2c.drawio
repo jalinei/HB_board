@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="hb-board-i2c" name="HB electrical connections">
+    <mxGraphModel dx="1180" dy="620" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1180" pageHeight="620" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Half-bridge board · J827 I²C and monitoring&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#ffffff;strokeColor=#ffffff;fontColor=#17253b;fontFamily=Arial;fontSize=26;" vertex="1" parent="1">
+          <mxGeometry x="50" y="25" width="1080" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="pebb" value="&lt;b&gt;PEBB U814 channel 2 / 3 / 4&lt;/b&gt;&lt;br&gt;one isolated I²C branch per HB board" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#dbeafe;strokeColor=#7ba7dc;fontColor=#17253b;fontFamily=Arial;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="60" y="125" width="310" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="connector" value="&lt;b&gt;HB J827&lt;/b&gt;&lt;br&gt;1 +5V_PGND · 2 PGND&lt;br&gt;7 SCL · 8 SDA" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#eef1f5;strokeColor=#aebac8;fontColor=#17253b;fontFamily=Arial;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="460" y="125" width="300" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="eeprom" value="&lt;b&gt;U803 · 24C02S&lt;/b&gt;&lt;br&gt;0x50 · 256 bytes&lt;br&gt;WP → PGND" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#eee7ff;strokeColor=#ad93dd;fontColor=#17253b;fontFamily=Arial;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="850" y="95" width="280" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="hs" value="&lt;b&gt;U815 · T117B high side&lt;/b&gt;&lt;br&gt;0x40 · ADDR_HS = 0" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#d9f5ee;strokeColor=#6bbca8;fontColor=#17253b;fontFamily=Arial;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="850" y="220" width="280" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="ls" value="&lt;b&gt;U811 · T117B low side&lt;/b&gt;&lt;br&gt;0x41 · ADDR_LS = 1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#d9f5ee;strokeColor=#6bbca8;fontColor=#17253b;fontFamily=Arial;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="850" y="335" width="280" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="signals" value="&lt;b&gt;Other J827 pins&lt;/b&gt;&lt;br&gt;3 ADDR_LS · 4 ADDR_HS&lt;br&gt;5 ALERT_HS · 6 ALERT_LS" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#fff0cc;strokeColor=#d8b067;fontColor=#17253b;fontFamily=Arial;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="460" y="315" width="300" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="testpoints" value="&lt;b&gt;Probe points&lt;/b&gt;&lt;br&gt;TP815 SDA · TP816 SCL&lt;br&gt;TP819 PGND" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#f5f8fc;strokeColor=#cbd5e1;fontColor=#17253b;fontFamily=Arial;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="60" y="315" width="310" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="U803 is the only application-data EEPROM. T117B sensor memory is not used for the HB record." style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#fff6df;strokeColor=#d8b067;fontColor=#17253b;fontFamily=Arial;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="60" y="500" width="1070" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="SCL / SDA" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#4d7dae;strokeWidth=2;fontColor=#17253b;fontSize=13;" edge="1" parent="1" source="pebb" target="connector">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="SCL / SDA" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#8d71c7;strokeWidth=2;fontColor=#17253b;fontSize=13;" edge="1" parent="1" source="connector" target="eeprom">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="SCL / SDA" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#4d9f88;strokeWidth=2;fontColor=#17253b;fontSize=13;" edge="1" parent="1" source="connector" target="hs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="SCL / SDA" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#4d9f88;strokeWidth=2;fontColor=#17253b;fontSize=13;" edge="1" parent="1" source="connector" target="ls">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#c9a04a;strokeWidth=2;fontColor=#17253b;fontSize=13;" edge="1" parent="1" source="connector" target="signals">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#8ca4b5;strokeWidth=2;fontColor=#17253b;fontSize=13;" edge="1" parent="1" source="connector" target="testpoints">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

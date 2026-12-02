@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="hb-eeprom-map" name="Half-bridge EEPROM map">
+    <mxGraphModel dx="1080" dy="520" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1080" pageHeight="730" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="HB 24C02S dedicated EEPROM · 256 bytes" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=26;fontStyle=1;fontColor=#17253b;" vertex="1" parent="1">
+          <mxGeometry x="80" y="30" width="900" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="One EEPROM per half-bridge · I²C 0x50 · 16-byte write pages" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=16;fontColor=#52647a;" vertex="1" parent="1">
+          <mxGeometry x="80" y="77" width="900" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="high-side" value="Operating record · offsets 0x00–0x03" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#7ba7dc;fontColor=#17253b;fontFamily=Arial;fontSize=17;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="125" width="440" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="low-side" value="Operating record · offsets 0x04–0x07" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f5ee;strokeColor=#6bbca8;fontColor=#17253b;fontFamily=Arial;fontSize=17;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="528" y="125" width="440" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="hs-eeprom2" value="0x00–0x01" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f8fc;strokeColor=#cbd5e1;fontColor=#52647a;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="80" y="177" width="216" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="hs-eeprom4" value="0x02–0x03" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f8fc;strokeColor=#cbd5e1;fontColor=#52647a;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="304" y="177" width="216" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ls-eeprom2" value="0x04–0x05" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f8fc;strokeColor=#cbd5e1;fontColor=#52647a;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="528" y="177" width="216" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ls-eeprom4" value="0x06–0x07" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f8fc;strokeColor=#cbd5e1;fontColor=#52647a;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="752" y="177" width="216" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="byte0" value="&lt;b&gt;byte 0&lt;/b&gt;&lt;br&gt;version = 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe0b2;strokeColor=#e68613;fontColor=#683b00;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="80" y="220" width="104" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="byte1" value="&lt;b&gt;byte 1&lt;/b&gt;&lt;br&gt;hours [7:0]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#7ba7dc;fontColor=#17253b;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="192" y="220" width="104" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="byte2" value="&lt;b&gt;byte 2&lt;/b&gt;&lt;br&gt;hours [15:8]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#7ba7dc;fontColor=#17253b;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="304" y="220" width="104" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="byte3" value="&lt;b&gt;byte 3&lt;/b&gt;&lt;br&gt;hours [23:16]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#7ba7dc;fontColor=#17253b;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="416" y="220" width="104" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="byte4-high" value="&lt;b&gt;byte 5 [7:4]&lt;/b&gt;&lt;br&gt;I max [3:0]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff0cc;strokeColor=#d8b067;fontColor=#17253b;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="640" y="220" width="104" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="byte4-low" value="&lt;b&gt;byte 5 [3:0]&lt;/b&gt;&lt;br&gt;V max [11:8]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f5ee;strokeColor=#6bbca8;fontColor=#17253b;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="640" y="268" width="104" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="byte5" value="&lt;b&gt;byte 4&lt;/b&gt;&lt;br&gt;V max [7:0]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f5ee;strokeColor=#6bbca8;fontColor=#17253b;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="528" y="220" width="104" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="byte6" value="&lt;b&gt;byte 6&lt;/b&gt;&lt;br&gt;I max [11:4]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff0cc;strokeColor=#d8b067;fontColor=#17253b;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="752" y="220" width="104" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="byte7" value="&lt;b&gt;byte 7&lt;/b&gt;&lt;br&gt;flags (8 bits)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eee7ff;strokeColor=#ad93dd;fontColor=#17253b;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="864" y="220" width="104" height="96" as="geometry" />
+        </mxCell>
+        <mxCell id="packing" value="&lt;b&gt;Byte 5 packing:&lt;/b&gt; bits 7:4 = current [3:0]; bits 3:0 = voltage [11:8]. Hours are little-endian." style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=16;fillColor=#f5f8fc;strokeColor=#cbd5e1;fontColor=#17253b;fontFamily=Arial;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="80" y="348" width="888" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="reserved-words" value="0x08–0x0F, 0x1D–0x1F and 0x2A–0xFF are unallocated and preserved. T117B sensor memory is never used." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fillColor=none;strokeColor=none;fontColor=#52647a;fontFamily=Arial;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="80" y="665" width="888" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="serial" value="&lt;b&gt;0x10–0x1C · board serial number&lt;/b&gt;&lt;br&gt;13 printable ASCII bytes · no stored terminator" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=16;fillColor=#dbeafe;strokeColor=#7ba7dc;fontColor=#17253b;fontFamily=Arial;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="80" y="458" width="888" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="key" value="&lt;b&gt;0x20–0x29 · panel access key&lt;/b&gt;&lt;br&gt;10 printable ASCII bytes · no stored terminator" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=16;fillColor=#eee7ff;strokeColor=#ad93dd;fontColor=#17253b;fontFamily=Arial;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="80" y="550" width="888" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

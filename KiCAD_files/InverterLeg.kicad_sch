@@ -14137,7 +14137,7 @@
 				)
 			)
 		)
-		(property "Value" "SMTSO3050CTJ"
+		(property "Value" "SMTSO3060CTJ"
 			(at 76.708 149.352 0)
 			(hide yes)
 			(show_name no)
@@ -14148,7 +14148,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:SMD-1_BD5.5-D4.0_H5"
+		(property "Footprint" "Footprints:SMD-1_BD5.5-D4.0_H6"
 			(at 90.17 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -14181,7 +14181,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2915636"
+		(property "LCSC" "C2915637"
 			(at 90.17 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -16006,7 +16006,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheet/C41421120_HC-PBB08-2-08-M-H1.0-G1-R-P-04.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheet/C41421120_HC-PBB08-2-08-F-H4.0-G1-R-P-06.pdf"
 			(at 62.23 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -16017,7 +16017,7 @@
 				)
 			)
 		)
-		(property "Description" "8-position, dual-row, 0.8 mm-pitch vertical SMD board-to-board plug, 1.0 mm body height"
+		(property "Description" "8-position, dual-row, 0.8 mm-pitch vertical SMD board-to-board plug, 2.0 mm body height"
 			(at 62.23 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -16028,7 +16028,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C41421120"
+		(property "LCSC" "C41421130"
 			(at 62.23 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -17400,7 +17400,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheet/C41421120_HC-PBB08-2-08-M-H1.0-G1-R-P-04.pdf"
+		(property "Datasheet" "${KIPRJMOD}/datasheet/C41421120_HC-PBB08-2-08-F-H4.0-G1-R-P-06.pdf"
 			(at 50.8 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17411,7 +17411,7 @@
 				)
 			)
 		)
-		(property "Description" "8-position, dual-row, 0.8 mm-pitch vertical SMD board-to-board plug, 1.0 mm body height"
+		(property "Description" "8-position, dual-row, 0.8 mm-pitch vertical SMD board-to-board plug, 2.0 mm body height"
 			(at 50.8 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -17422,7 +17422,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C41421120"
+		(property "LCSC" "C41421130"
 			(at 50.8 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -19422,7 +19422,7 @@
 				)
 			)
 		)
-		(property "Value" "SMTSO3050CTJ"
+		(property "Value" "SMTSO3060CTJ"
 			(at 276.352 118.872 0)
 			(hide yes)
 			(show_name no)
@@ -19433,7 +19433,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:SMD-1_BD5.5-D4.0_H5"
+		(property "Footprint" "Footprints:SMD-1_BD5.5-D4.0_H6"
 			(at 262.89 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -19466,7 +19466,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2915636"
+		(property "LCSC" "C2915637"
 			(at 262.89 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -19952,7 +19952,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheet/C41421120_HC-PBB08-2-08-M-H1.0-G1-R-P-04.pdf"
+		(property "Datasheet" "file://${KIPRJMOD}/datasheet/C41421120_HC-PBB08-2-08-F-H4.0-G1-R-P-06.pdf"
 			(at 360.68 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -19963,7 +19963,7 @@
 				)
 			)
 		)
-		(property "Description" "8-position, dual-row, 0.8 mm-pitch vertical SMD board-to-board plug, 1.0 mm body height"
+		(property "Description" "8-position, dual-row, 0.8 mm-pitch vertical SMD board-to-board plug, 2.0 mm body height"
 			(at 360.68 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -19974,7 +19974,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C41421120"
+		(property "LCSC" "C41421130"
 			(at 360.68 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -26768,7 +26768,7 @@
 				)
 			)
 		)
-		(property "Value" "SMTSO3050CTJ"
+		(property "Value" "SMTSO3060CTJ"
 			(at 76.708 82.042 0)
 			(hide yes)
 			(show_name no)
@@ -26779,7 +26779,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Footprints:SMD-1_BD5.5-D4.0_H5"
+		(property "Footprint" "Footprints:SMD-1_BD5.5-D4.0_H6"
 			(at 90.17 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -26801,7 +26801,7 @@
 				)
 			)
 		)
-		(property "Description" "Tin-plated PCB surface-mount round threaded standoff, M3 x 5 mm"
+		(property "Description" "Tin-plated PCB surface-mount round threaded standoff, M3 x 6 mm"
 			(at 90.17 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -26812,7 +26812,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2915636"
+		(property "LCSC" "C2915637"
 			(at 90.17 80.01 0)
 			(hide yes)
 			(show_name no)

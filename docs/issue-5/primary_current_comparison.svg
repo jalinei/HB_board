@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750">
+<rect width="1000" height="750" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172334">
+<text x="35" y="38" font-size="24" font-weight="bold">TE1212 — primary current: normal vs magnetic saturation</text>
+<text x="35" y="65" font-size="15" fill="#475569">Open secondary · symmetrical bipolar excitation · conceptual oscilloscope traces</text>
+<rect x="30" y="85" width="940" height="165" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="30" y="264" width="940" height="190" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/>
+<rect x="30" y="468" width="940" height="210" rx="8" fill="#fff7ed" stroke="#fed7aa"/>
+<g stroke="#cbd5e1" stroke-dasharray="4 5" stroke-width="1">
+<path d="M165 122 V651"/><path d="M345 122 V651"/><path d="M525 122 V651"/><path d="M705 122 V651"/><path d="M885 122 V651"/>
+</g>
+<g stroke="#64748b" stroke-width="1.3" stroke-dasharray="5 4"><path d="M165 178 H945"/><path d="M165 367 H945"/><path d="M165 580 H945"/></g>
+<g font-size="17" font-weight="bold"><text x="50" y="111">CH2 · Vprimary</text><text x="50" y="291" fill="#166534">CH1 · Iprimary — NORMAL</text><text x="50" y="495" fill="#b91c1c">CH1 · Iprimary — SATURATION</text></g>
+<g font-size="14" fill="#475569"><text x="150" y="140" text-anchor="end">+Vin</text><text x="150" y="183" text-anchor="end">0</text><text x="150" y="222" text-anchor="end">−Vin</text><text x="150" y="371" text-anchor="end">0 A</text><text x="150" y="584" text-anchor="end">0 A</text></g>
+<path d="M165 136 H345 V218 H525 V136 H705 V218 H885" stroke="#2563eb" stroke-width="3.5" fill="none" stroke-linejoin="round"/>
+<path d="M165 417 L345 317 L525 417 L705 317 L885 417" stroke="#15803d" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<text x="365" y="310" font-size="14" fill="#166534">Approximately constant slope: dI/dt ≈ V/Lm</text>
+<path d="M165 645 C182 615 194 606 220 602 L290 563 C315 548 330 530 345 515 C362 545 374 554 400 558 L470 597 C495 612 510 630 525 645 C542 615 554 606 580 602 L650 563 C675 548 690 530 705 515 C722 545 734 554 760 558 L830 597 C855 612 870 630 885 645" stroke="#c2410c" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M165 645 L345 515 M345 515 L525 645 M525 645 L705 515 M705 515 L885 645" stroke="#94a3b8" stroke-dasharray="5 5" fill="none" opacity="0.35"/>
+<circle cx="305" cy="552" r="5" fill="#b91c1c"/><path d="M305 552 L280 520 H183" fill="none" stroke="#b91c1c" stroke-width="1.5"/><text x="182" y="514" font-size="13" fill="#b91c1c">Saturation knee</text>
+<circle cx="485" cy="606" r="5" fill="#b91c1c"/><path d="M485 606 L460 638 H390" fill="none" stroke="#b91c1c" stroke-width="1.5"/><text x="388" y="654" font-size="13" fill="#b91c1c">Negative knee</text>
+<text x="550" y="507" font-size="13" fill="#b91c1c">Increasing |dI/dt| near both extrema</text>
+<text x="165" y="700" font-size="13" fill="#475569">0</text><text x="345" y="700" font-size="13" text-anchor="middle" fill="#475569">T/2</text><text x="525" y="700" font-size="13" text-anchor="middle" fill="#475569">T</text><text x="705" y="700" font-size="13" text-anchor="middle" fill="#475569">3T/2</text><text x="885" y="700" font-size="13" text-anchor="middle" fill="#475569">2T</text>
+<text x="35" y="731" font-size="14" fill="#475569">Illustrative only; amplitudes not to scale. Ldiff ≈ Vcore/(dI/dt). Stop at the first reproducible knee.</text>
+</g></svg>
